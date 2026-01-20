@@ -19,3 +19,6 @@ Thumbs.db
 
 # Medios subidos por usuarios 
 media/
+
+# fichero con token
+token
