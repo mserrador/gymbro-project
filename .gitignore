@@ -1,0 +1,21 @@
+# .gitignore
+
+# Entornos virtuales
+
+venv/
+env/
+.env
+
+# Base de datos
+db.sqlite3
+
+# Python cache
+__pychache__/
+*.pyc
+
+# Archivos de sistema 
+.DS_Store
+Thumbs.db
+
+# Medios subidos por usuarios 
+media/
